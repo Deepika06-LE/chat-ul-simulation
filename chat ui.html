@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chat UI Simulator</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="chat-container">
+  
+  <!-- Model Selection -->
+  <div class="model-selector">
+    <button class="model-btn active" onclick="selectModel('Model A')">Model A</button>
+    <button class="model-btn" onclick="selectModel('Model B')">Model B</button>
+    <button class="model-btn" onclick="selectModel('Model C')">Model C</button>
+  </div>
+
+  <div class="messages" id="messages"></div>
+
+  <div class="input-area">
+    <input type="text" id="userInput" placeholder="Type a message…">
+    <button class="send-btn" oncli
